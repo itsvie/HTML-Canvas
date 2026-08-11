@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 14</title>
+</head>
+
+<body>
+    <h1>Setengah Lingkaran</h1>
+    <canvas id="myCanvas" width="640" height="480" style="border:1px solid Grey;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+
+        //membuat lingkaran
+        ctx.beginPath();
+        ctx.arc(200, 150, 100, 0, Math.PI); //lingkaran penuh
+        ctx.fillStyle = "Red"; //warna lingkaran
+        ctx.fill();
+        ctx.lineWidth = 4; //tebal border lingkaran
+        ctx.strokeStyle = "Blue"; //warna border lingkaran
+        ctx.stroke(); //gambar lingkarannya
+    </script>
+
+</body>
+
+</html>

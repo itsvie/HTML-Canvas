@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Bendera Jepang</title>
+</head>
+
+<body style="text-align: center;">
+    <h1> Menggambar Bendera Jepang </h1>
+
+    <canvas id="myCanvas" width="400" height="250" style="border:2px solid black;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+
+        // Gambar persegi panjang putih untuk bendera
+        ctx.fillStyle = "White";
+        ctx.rect(0, 0, canvas.width, canvas.height); //ukuran width dan height persegi penjang mengikuti ukuran canvas
+        ctx.fill();
+
+        // Garis pinggir bendera di dalam canvas
+        ctx.strokeStyle = "white";
+        ctx.lineWidth = 2;
+        ctx.strokeRect(0, 0, canvas.width, canvas.height);
+
+        // Gambar lingkaran merah di tengah
+        ctx.beginPath();
+        ctx.arc(canvas.width / 2, canvas.height / 2, 70, 0, Math.PI * 2); //lingkaran ditengah dengan width dan height setengah dari canvas
+        ctx.fillStyle = "Red";
+        ctx.fill();
+        ctx.closePath();
+    </script>
+</body>
+
+</html>
+

@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 12</title>
+</head>
+
+<body>
+    <h1>Lingkaran Penuh</h1>
+    <canvas id="myCanvas" width="640" height="480" style="border:1px solid Grey;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+
+        //membuat lingkaran
+        ctx.beginPath();
+        ctx.arc(200, 150, 100, 0, 2 * Math.PI);
+        ctx.stroke();
+    </script>
+
+</body>
+
+</html>

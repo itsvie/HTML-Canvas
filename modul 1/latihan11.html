@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Latihan 11</title>
+</head>
+
+<body>
+    <h1>Membuat Segitiga dengan Garis</h1>
+    <canvas id="myCanvas" width="640" height="480" style="border:1px solid Grey;"></canvas>
+
+    <script>
+        const canvas = document.getElementById("myCanvas");
+        const ctx = canvas.getContext("2d");
+
+        //membuat segitiga
+        ctx.beginPath(); //buat garis baru
+
+        //garis pertama
+        ctx.moveTo(100,100); //titik awal
+        ctx.lineTo(100,300); //titik akhir garis pertama
+
+        //garis kedua
+        ctx.lineTo(300,300); //titik akhir garis kedua
+
+        //garis ketiga
+        ctx.closePath(); //dari titik akhir garis ke 2 ke titik awal garis ke 1
+
+        //gambarlah garisnya
+        ctx.stroke();
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html>
+<title>Latihan4</title>
+
+<body>
+    <h1>Latihan4 - Menggambar Garis</h1>
+
+    <canvas id="myCanvas" width="200" height="100">
+        <script>
+            //membuat canvas
+            const canvas = document.getElementById("myCanvas");
+            const ctx = canvas.getContext("2d");
+
+            //mulai buat garis
+            ctx.beginPath();
+
+            //titik awal garis
+            ctx.moveTo(0, 0);
+
+            //titik akhir garis
+            ctx.lineTo(200, 100);
+
+            //gambar garisnya
+            ctx.stroke();
+
+        </script>
+    </canvas>
+</body>
+
+</html>
